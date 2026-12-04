@@ -34,6 +34,7 @@ public class Main {
         for (int i = 0; i < s; i++) {
             for (int j = 0; j < s; j++) {
                 newBoard[i][j] = (int)(1.1*(board[i][j] + board[(i+1)%s][j] + board[i][(j+1)%s] + board[(i+1)%s][(j+1)%s])/4);
+
                 if (newBoard[i][j] > 15) {
                     newBoard[i][j] = 15;
                 }
@@ -64,6 +65,20 @@ public class Main {
         System.out.print("\n");
     }
 
+    /**
+     * counts how often a certain char is on the board
+     * @param board the board
+     * @param s the boards size
+     */
+    public static void countFreq(int[][] board, int s) {
+        int[] frequencies = new int[16];
+        for (int i = 0; i < s; i++) {
+            for (int j = 0; j < s; j++) {
+                frequencies[board[i][j]]++;
+            }
+        }
+        System.out.println(Arrays.toString(frequencies));
+    }
 
     static void main() {
         int s = 100;
@@ -74,5 +89,6 @@ public class Main {
             board = smoothenBoard(board,s);
         }
         display(board,s);
+        countFreq(board,s);
     }
 }
