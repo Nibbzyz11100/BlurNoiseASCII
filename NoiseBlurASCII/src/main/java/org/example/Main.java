@@ -2,6 +2,7 @@ package org.example;
 
 import java.util.Arrays;
 import java.util.Random;
+import java.util.Scanner;
 
 
 public class Main {
@@ -81,7 +82,10 @@ public class Main {
     }
 
     static void main() {
-        int s = 100;
+        Scanner scan = new Scanner(System.in);
+        System.out.println("enter size");
+
+        int s = scan.nextInt();
 
         int[][] board = generateBoard(s);
 
@@ -90,5 +94,12 @@ public class Main {
         }
         display(board,s);
         countFreq(board,s);
+
+        Scanner scan2 = new Scanner(System.in);
+        String exit;
+        do {
+            System.out.println("press enter to end");
+            exit = scan2.nextLine();
+        } while(! exit.isEmpty());
     }
 }
