@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="NoiseBlurASCII:jar2">
+    <output-path>$PROJECT_DIR$/out/artifacts/NoiseBlurASCII_jar2</output-path>
+    <root id="archive" name="NoiseBlurASCII.jar">
+      <element id="module-output" name="NoiseBlurASCII" />
+    </root>
+  </artifact>
+</component>
